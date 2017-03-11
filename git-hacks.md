@@ -1,4 +1,4 @@
-# Split big repo to different ones
+## Split big repo to different ones
 
 I tried git subtree approach(I tried git-splits), but the issue for me is that before, I combined that repo with few other repos - (I wanted to merge multiple repos as subdirectories of this repo), in which case history has some non-existant directories (it was there when they were independent repos, but since got merged to subdirectories, they dont exist now.) So I was facing two problems - 1. it was causing some duplicate commits. 2. It still had some unwanted commits because of above mentioned issues( commits which install non-existant files )
 
