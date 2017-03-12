@@ -39,6 +39,14 @@ $ python third_party/fetch_packages.py
 * run scons from sandbox directory
 
 ```
-$ scons
+$ scons -j ${JOBS_COUNT:-$(grep -c processor /proc/cpuinfo || echo 1)}
 ```
 
+* Bunch of failures and had to install below packages
+```
+$ apt-get install -y autoconf automake bison debhelper flex cmake libcurl4-openssl-dev libexpat-dev libgettextpo0 libprotobuf-dev libtool libxml2-utils lsb-release make protobuf-compiler python-all cmake javahelper ant default-jdk libcommons-codec-java libhttpcore-java liblog4j1.2-java nodejs
+```
+* Build packages
+```
+$ make -f packages.make all
+```
