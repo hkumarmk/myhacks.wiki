@@ -50,3 +50,9 @@ $ apt-get install -y autoconf automake bison debhelper flex cmake libcurl4-opens
 ```
 $ make -f packages.make all
 ```
+
+# Reference
+https://fpy.cz/building-opencontrail.html
+https://github.com/Juniper/contrail-packages
+https://github.com/Juniper/contrail-packaging
+https://juniper.github.io/contrail-vnc/README.html
