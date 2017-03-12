@@ -36,3 +36,9 @@ $ dpkg -i *.deb
 ```
 $ python third_party/fetch_packages.py
 ```
+* run scons from sandbox directory
+
+```
+$ scons
+```
+
