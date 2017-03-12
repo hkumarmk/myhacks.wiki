@@ -52,7 +52,7 @@ $ make -f packages.make all
 ```
 
 # Reference
-https://fpy.cz/building-opencontrail.html
-https://github.com/Juniper/contrail-packages
-https://github.com/Juniper/contrail-packaging
-https://juniper.github.io/contrail-vnc/README.html
+* https://fpy.cz/building-opencontrail.html
+* https://github.com/Juniper/contrail-packages
+* https://github.com/Juniper/contrail-packaging
+* https://juniper.github.io/contrail-vnc/README.html
